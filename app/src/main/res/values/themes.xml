@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.KasPintarAI" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/emerald_600</item>
+        <item name="colorPrimaryDark">@color/emerald_700</item>
+        <item name="colorAccent">@color/emerald_600</item>
+        <item name="android:statusBarColor">@color/emerald_700</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
